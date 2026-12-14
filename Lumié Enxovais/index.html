@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lumié Enxovais</title>
+    <meta name="description"
+        content="Enxovais que transformam. Jogos de cama, edredons, toalhas, cortinas, almofadas e decoração com entrega para todo o Brasil.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ícones (sprite SVG) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z" />
+                <circle cx="6.5" cy="17.5" r="1.8" />
+                <circle cx="17" cy="17.5" r="1.8" />
+            </symbol>
+            <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l8 3v6c0 4.5-3.2 7.5-8 9-4.8-1.5-8-4.5-8-9V6z" />
+                <path d="M8.5 12l2.5 2.5 4.5-5" />
+            </symbol>
+            <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="5" width="19" height="14" rx="2" />
+                <path d="M2.5 10h19M6 15h4" />
+            </symbol>
+            <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="10" r="6.5" />
+                <path
+                    d="M12 6.5l1.1 2.3 2.5.3-1.8 1.7.5 2.5-2.3-1.2-2.3 1.2.5-2.5-1.8-1.7 2.5-.3zM8.5 16l-1.5 5 5-2 5 2-1.5-5" />
+            </symbol>
+            <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round">
+                <circle cx="11" cy="11" r="6.5" />
+                <path d="M16 16l4.5 4.5" />
+            </symbol>
+            <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+            </symbol>
+            <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0112 7.6 4.3 4.3 0 0119.5 10c0 5.4-7.5 10-7.5 10z" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12h16M14 6l6 6-6 6" />
+            </symbol>
+            <symbol id="i-chev-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 5l-7 7 7 7" />
+            </symbol>
+            <symbol id="i-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 5l7 7-7 7" />
+            </symbol>
+            <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round">
+                <path d="M5 5l14 14M19 5L5 19" />
+            </symbol>
+            <symbol id="i-sparkle" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25c1.1.37 2.3.57 3.6.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.3.2 2.5.57 3.6a1 1 0 01-.25 1z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z" />
+            </symbol>
+            <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.3" cy="6.7" r=".8" fill="currentColor" />
+            </symbol>
+            <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M14 8V6.5c0-.7.2-1 1.1-1H17V2h-2.7C11.4 2 10 3.7 10 6.2V8H7.5v3.5H10V22h4V11.5h2.8L17.3 8z" />
+            </symbol>
+            <symbol id="i-pinterest" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M12 2a10 10 0 00-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.400.8-2.400 1.800-2.400.9 0 1.300.6 1.300 1.400 0 .9-.5 2.100-.8 3.300-.2 1 .5 1.800 1.500 1.800 1.800 0 3.200-1.900 3.200-4.600 0-2.400-1.700-4.100-4.200-4.100-2.900 0-4.600 2.200-4.600 4.400 0 .9.300 1.800.8 2.300.1.100.1.200.1.300l-.3 1.100c0 .2-.2.200-.4.100-1.300-.6-2.100-2.500-2.100-4 0-3.300 2.400-6.300 6.900-6.300 3.600 0 6.400 2.600 6.400 6 0 3.600-2.300 6.500-5.400 6.500-1.100 0-2.100-.6-2.400-1.200l-.7 2.500c-.2.900-.9 2.100-1.300 2.800A10 10 0 1012 2z" />
+            </symbol>
+            <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linejoin="round">
+                <path d="M3 21l1.5-4.8A8.8 8.800 0 1112 20.8a8.8 8.8 0 01-4.2-1.100z" />
+                <path d="M9 8.5c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-1 .8c-1-.4-2-1.400-2.400-2.400l.8-1-1-2z"
+                    fill="currentColor" stroke="none" />
+            </symbol>
+
+            <!-- Ícones das categorias -->
+            <symbol id="c-cama" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 20v32M56 44v8" />
+                <rect x="8" y="36" width="48" height="9" rx="2" />
+                <rect x="13" y="27" width="16" height="9" rx="3.5" />
+                <rect x="33" y="27" width="16" height="9" rx="3.5" />
+                <path d="M8 52v-7M56 45v7" />
+            </symbol>
+            <symbol id="c-edredom" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="38" width="46" height="13" rx="6" />
+                <rect x="12" y="26" width="40" height="12" rx="6" />
+                <rect x="16" y="14" width="32" height="12" rx="6" />
+                <path d="M18 44.500h28M20 32h24M24 20h16" />
+            </symbol>
+            <symbol id="c-toalhas" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="10" y="40" width="44" height="11" rx="2" />
+                <rect x="13" y="29" width="38" height="11" rx="2" />
+                <rect x="16" y="18" width="32" height="11" rx="2" />
+                <path d="M16 44h32M16 47h32M19 33h26M19 36h26M22 22h20M22 25h20" />
+            </symbol>
+            <symbol id="c-cortinas" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 10h54" />
+                <circle cx="5" cy="10" r="1.500" />
+                <circle cx="59" cy="10" r="1.500" />
+                <path d="M12 12h14c-3 10-3 20 0 28l2 12H8l2-12c3-8 3-18 2-28z" />
+                <path d="M52 12H38c3 10 3 20 0 28l-2 12h20l-2-12c-3-8-3-18-2-28z" />
+                <path d="M17 16c1 10 1 20-1 30M47 16c-1 10-1 20 1 30" />
+            </symbol>
+            <symbol id="c-almofada" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path style="fill:var(--bege)"
+                    d="M21 11C27.6 7 36.4 7 43 11C44.5 15.7 44.5 22.3 43 27C36.4 31 27.6 31 21 27C19.5 22.3 19.5 15.7 21 11z" />
+                <path d="M27 19h10" />
+                <path style="fill:var(--bege)"
+                    d="M5 30C13.4 26 24.6 26 33 30C34.5 35.4 34.5 42.6 33 48C24.6 52 13.4 52 5 48C3.5 42.6 3.5 35.4 5 30z" />
+                <path d="M11 39h16" />
+                <path style="fill:var(--bege)"
+                    d="M31 34C39.4 30 50.6 30 59 34C60.5 39.4 60.5 46.6 59 52C50.6 56 39.4 56 31 52C29.5 46.6 29.5 39.4 31 34z" />
+                <path d="M37 43h16" />
+            </symbol>
+            <symbol id="c-decoracao" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M28 26h8l-1 5c5 3 9 8 9 14 0 6-5 9-12 9s-12-3-12-9c0-6 4-11 9-14z" />
+                <path d="M32 26c0-6 1-12 4-17M32 26c-2-4-5-8-8-10" />
+                <circle cx="36.500" cy="8" r="1.500" />
+                <circle cx="23" cy="15" r="1.500" />
+                <circle cx="51" cy="49" r="5" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="logoTopo">
+            <a href="#inicio" class="logo" aria-label="Lumié Enxovais - página inicial">
+                <span class="logoName">Lumié</span>
+                <span class="logoSub">Enxovais</span>
+            </a>
+
+            <button class="menu1" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="menu" aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#colecoes">Coleções</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#promocoes">Promoções</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header2">
+                <button id="botaoBusca" aria-label="Buscar"><svg class="icon">
+                        <use href="#i-search" />
+                    </svg></button>
+                <button aria-label="Minha conta"><svg class="icon">
+                        <use href="#i-user" />
+                    </svg></button>
+                <button class="botaoFavoritos" id="botaoFavoritos" aria-label="Favoritos"><svg class="icon">
+                        <use href="#i-heart" />
+                    </svg><span class="contadorCarrinho" id="favCount" hidden>0</span></button>
+                <button class="botaoCarrinho" id="botaoCarrinho" aria-label="Sacola de compras"><svg class="icon">
+                        <use href="#i-bag" />
+                    </svg><span class="contadorCarrinho" id="cartCount" hidden>0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="inicio">
+
+        <!-- Banner -->
+        <section class="secao1" aria-label="Destaque">
+            <img class="bannerImg" src="assets/banner.jpg"
+                alt="Cama com enxoval bege e almofadas em um quarto aconchegante">
+            <div class="titulo1">
+                <div class="tituloEnxovais">
+                    <h1>O conforto começa no seu quarto.</h1>
+                    <p class="subtitulodo1">Qualidade que encanta, conforto que acolhe. Cada detalhe pensado para transformar seu descanso em um momento especial.</p>
+                    <a href="#colecoes" class="btn btnDourado">Ver coleção</a>
+                </div>
+            </div>
+            <div class="slidesBanner" role="tablist" aria-label="Slides do banner" hidden></div>
+        </section>
+
+        <!-- Categorias -->
+        <section class="secao2" id="categorias">
+            <div class="container">
+                <h2 class="tituloCategorias">Categorias</h2>
+                <ul class="categories">
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-cama" />
+                                </svg></span>
+                            <strong>Jogos de cama</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-edredom" />
+                                </svg></span>
+                            <strong>Edredons</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-toalhas" />
+                                </svg></span>
+                            <strong>Toalhas</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-cortinas" />
+                                </svg></span>
+                            <strong>Cortinas</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-almofada" />
+                                </svg></span>
+                            <strong>Almofadas</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="categoriesCircle"><svg class="categoriesIcon" aria-hidden="true">
+                                    <use href="#c-decoracao" />
+                                </svg></span>
+                            <strong>Decoração</strong>
+                            <em>Ver mais <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Produtos em destaque -->
+        <section class="secao3" id="promocoes">
+            <div class="container">
+                <div class="sectionProdutos">
+                    <h2 class="tituloProdutos">Produtos em destaque</h2>
+                    <a href="#" class="linkTodos">Ver todos <svg class="icon">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+
+                <div class="products">
+                    <article class="product">
+                        <div class="productMedia">
+                            <img src="assets/algodaoegipcio.jpg" alt="Jogo de Cama Algodão Egípcio 300 Fios">
+                            <button class="productFavoritar" aria-label="Favoritar" aria-pressed="false"><svg
+                                    class="icon">
+                                    <use href="#i-heart" />
+                                </svg></button>
+                        </div>
+                        <div class="productBody">
+                            <h3>Jogo de Cama Algodão Egípcio 300 Fios</h3>
+                            <div class="rating" aria-label="Avaliação 4,5 de 5">
+                                <span class="stars" style="--rating:4.5"></span><small>(128)</small>
+                            </div>
+                            <p class="productPrice">R$ 650,00</p>
+                            <p class="productParcela">ou até 12x de R$ 54,17 sem juros</p>
+                            <button class="btnCarrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <div class="productMedia">
+                            <img src="assets/edredom.jpg" alt="Edredom Altenburg Plush Ultra Soft">
+                            <button class="productFavoritar" aria-label="Favoritar" aria-pressed="false"><svg
+                                    class="icon">
+                                    <use href="#i-heart" />
+                                </svg></button>
+                        </div>
+                        <div class="productBody">
+                            <h3>Edredom Altenburg Plush Ultra Soft</h3>
+                            <div class="rating" aria-label="Avaliação 4,5 de 5">
+                                <span class="stars" style="--rating:4.5"></span><small>(94)</small>
+                            </div>
+                            <p class="productPrice">R$ 515,90</p>
+                            <p class="productParcela">ou até 12x de R$ 42,99 sem juros</p>
+                            <button class="btnCarrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <div class="productMedia">
+                            <img src="assets/jogodetoalhas.jpg" alt="Jogo de Toalhas 5 Peças Fio Penteado">
+                            <button class="productFavoritar" aria-label="Favoritar" aria-pressed="false"><svg
+                                    class="icon">
+                                    <use href="#i-heart" />
+                                </svg></button>
+                        </div>
+                        <div class="productBody">
+                            <h3>Jogo de Toalhas 5 Peças Fio Penteado</h3>
+                            <div class="rating" aria-label="Avaliação 4,5 de 5">
+                                <span class="stars" style="--rating:4.5"></span><small>(76)</small>
+                            </div>
+                            <p class="productPrice">R$ 470,00</p>
+                            <p class="productParcela">ou até 12x de R$ 39,17 sem juros</p>
+                            <button class="btnCarrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <div class="productMedia">
+                            <img src="assets/almofada.jpg" alt="Almofada Decorativa Lumié Linho">
+                            <button class="productFavoritar" aria-label="Favoritar" aria-pressed="false"><svg
+                                    class="icon">
+                                    <use href="#i-heart" />
+                                </svg></button>
+                        </div>
+                        <div class="productBody">
+                            <h3>Almofada Decorativa Lumié Linho</h3>
+                            <div class="rating" aria-label="Avaliação 4,5 de 5">
+                                <span class="stars" style="--rating:4.5"></span><small>(53)</small>
+                            </div>
+                            <p class="productPrice">R$ 230,90</p>
+                            <p class="productParcela">ou até 12x de R$ 19,24 sem juros</p>
+                            <button class="btnCarrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por que escolher -->
+        <section class="secao4" id="sobre">
+            <div class="container">
+                <h2 class="tituloSobre">Por que escolher a Lumié?</h2>
+                <ul class="benefits">
+                    <li>
+                        <svg class="iconSobre">
+                            <use href="#i-truck" />
+                        </svg>
+                        <div>
+                            <h3>Entrega para todo Brasil</h3>
+                            <p>Entregamos com agilidade e segurança para todo o país.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg class="iconSobre">
+                            <use href="#i-shield" />
+                        </svg>
+                        <div>
+                            <h3>Compra segura</h3>
+                            <p>Compre com tranquilidade, sabendo que seus dados estão protegidos.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg class="iconSobre">
+                            <use href="#i-card" />
+                        </svg>
+                        <div>
+                            <h3>Parcele em até 12x sem juros</h3>
+                            <p>Facilidade no pagamento para você comprar sem preocupações.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg class="iconSobre">
+                            <use href="#i-award" />
+                        </svg>
+                        <div>
+                            <h3>Qualidade premium</h3>
+                            <p>Materiais selecionados e acabamento impecável.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Coleções -->
+        <section class="secao5" id="colecoes">
+            <div class="container">
+                <h2 class="sectionTitle">Nossas coleções</h2>
+                <ul class="collections">
+                    <li>
+                        <a href="#">
+                            <img src="assets/colecaodebanho.jpg" alt="">
+                            <span class="collectionsLabel"><small>Coleção</small><strong>Banho</strong><em>Ver coleção
+                                    <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></em></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/colecaoinfantil.jpg" alt="">
+                            <span class="collectionsLabel"><small>Coleção</small><strong>Infantil</strong><em>Ver coleção
+                                    <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></em></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/colecaosolteiro.jpg" alt="">
+                            <span class="collectionsLabel"><small>Coleção</small><strong>Solteiro</strong><em>Ver
+                                    coleção <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></em></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/colecaocortinas.jpg" alt="">
+                            <span class="collectionsLabel"><small>Coleção</small><strong>Cortinas</strong><em>Ver
+                                    coleção <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></em></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/colecaocasal.jpg" alt="">
+                            <span class="collectionsLabel"><small>Coleção</small><strong>Casal</strong><em>Ver coleção
+                                    <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></em></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="secao6" aria-labelledby="depoimentos-titulo">
+            <div class="container">
+                <h2 class="tituloDepoimentos" id="depoimentos-titulo">O que nossos clientes dizem</h2>
+                <div class="testimonials">
+                    <button class="testimonialsNav" id="prevTesti" aria-label="Depoimento anterior"><svg class="icon">
+                            <use href="#i-chev-l" />
+                        </svg></button>
+
+                    <div class="testimonialsTrack" id="testiTrack">
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Juliana A.</strong>
+                                <span class="stars" style="--rating:5" aria-label="5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“A qualidade dos produtos é incrível! Meu quarto ficou um verdadeiro sonho.
+                                Super recomendo!”</blockquote>
+                        </figure>
+
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Carlos R.</strong>
+                                <span class="stars" style="--rating:5" aria-label="5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“Entrega super rápida e tudo muito bem embalado. Toalhas macias e com ótimo
+                                acabamento.”</blockquote>
+                        </figure>
+
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Leticia M.</strong>
+                                <span class="stars" style="--rating:5" aria-label="5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“Simplesmente perfeita! O edredom é maravilhoso, muito confortável e quentinho.”
+                            </blockquote>
+                        </figure>
+
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Fernanda S.</strong>
+                                <span class="stars" style="--rating:5" aria-label="5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“Os lençóis são macios e não esquentam. Já lavei várias vezes e continuam como
+                                novos.”</blockquote>
+                        </figure>
+
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Rafael T.</strong>
+                                <span class="stars" style="--rating:5" aria-label="5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“Comprei o jogo de toalhas de presente e a embalagem estava linda. Minha mãe
+                                amou!”</blockquote>
+                        </figure>
+
+                        <figure class="testimonial">
+                            <figcaption>
+                                <strong>Ana Paula C.</strong>
+                                <span class="stars" style="--rating:4.5" aria-label="4,5 de 5 estrelas"></span>
+                            </figcaption>
+                            <blockquote>“Atendimento excelente e o pedido chegou antes do prazo. As almofadas combinaram
+                                com a sala.”</blockquote>
+                        </figure>
+                    </div>
+
+                    <button class="testimonialsNav" id="nextTesti" aria-label="Próximo depoimento"><svg class="icon">
+                            <use href="#i-chev-r" />
+                        </svg></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" aria-label="Newsletter">
+            <div class="container newsletterInner">
+                <div class="newsletterText">
+                    <svg class="icon iconDourado">
+                        <use href="#i-sparkle" />
+                    </svg>
+                    <div>
+                        <h2>Receba novidades e promoções exclusivas</h2>
+                        <p>Cadastre-se e ganhe 10% de desconto na sua primeira compra!</p>
+                    </div>
+                </div>
+                <form class="newsletterForm" id="newsletterForm" novalidate>
+                    <label for="email" class="srOnly">Seu e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                    <button type="submit" class="btn btnDourado">Cadastrar</button>
+                </form>
+                <p class="newsletterMsg" id="newsletterMsg" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer" id="contato">
+        <div class="container footerGrid">
+            <div class="footerBrand">
+                <a href="#inicio" class="logo" aria-label="Lumié Enxovais">
+                    <span class="logoName">Lumié</span>
+                    <span class="logoSub">Enxovais</span>
+                </a>
+                <p>Enxovais que transformam seu quarto em um lugar de conforto e bem-estar.</p>
+                <div class="social">
+                    <a href="#" aria-label="Instagram"><svg class="icon">
+                            <use href="#i-instagram" />
+                        </svg></a>
+                    <a href="#" aria-label="Facebook"><svg class="icon">
+                            <use href="#i-facebook" />
+                        </svg></a>
+                    <a href="#" aria-label="WhatsApp"><svg class="icon">
+                            <use href="#i-whatsapp" />
+                        </svg></a>
+                </div>
+            </div>
+
+            <nav class="footerCol" aria-label="Institucional">
+                <h3>Institucional</h3>
+                <a href="#">Sobre Nós</a>
+                <a href="#">Nossas Lojas</a>
+            </nav>
+
+            <nav class="footerCol" aria-label="Atendimento">
+                <h3>Atendimento</h3>
+                <a href="#">Central de Ajuda</a>
+                <a href="#">Trocas e Devoluções</a>
+                <a href="#">Acompanhe seu Pedido</a>
+                <a href="#">Fale Conosco</a>
+            </nav>
+
+            <nav class="footerCol" aria-label="Políticas">
+                <h3>Políticas</h3>
+                <a href="#">Política de Troca</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </nav>
+
+            <div class="footerCol footerContact">
+                <h3>Contato</h3>
+                <p><svg class="icon">
+                        <use href="#i-phone" />
+                    </svg> (62) 99999-9999</p>
+                <p><svg class="icon">
+                        <use href="#i-mail" />
+                    </svg> contato@lumie.com.br</p>
+                <p><svg class="icon">
+                        <use href="#i-pin" />
+                    </svg> Goiânia, GO</p>
+            </div>
+        </div>
+
+        <div class="footerBottom">
+            <div class="container footerBottomInner">
+                <span>© Todos os direitos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Fundo escuro atrás dos painéis -->
+    <div class="fundoPainel" id="fundoPainel"></div>
+
+    <!-- Busca -->
+    <div class="busca" id="busca" role="dialog" aria-label="Buscar no site" aria-hidden="true">
+        <div class="container buscaInner">
+            <form class="buscaForm" id="buscaForm" role="search">
+                <svg class="icon">
+                    <use href="#i-search" />
+                </svg>
+                <input type="search" id="buscaCampo" placeholder="Busque por produtos, categorias ou coleções"
+                    autocomplete="off" aria-label="Buscar">
+                <button type="button" class="fecharBusca" id="fecharBusca" aria-label="Fechar busca"><svg class="icon">
+                        <use href="#i-close" />
+                    </svg></button>
+            </form>
+            <ul class="buscaResultados" id="buscaResultados" aria-live="polite"></ul>
+        </div>
+    </div>
+
+    <!-- Favoritos -->
+    <aside class="painel" id="painelFavoritos" aria-label="Meus favoritos" aria-hidden="true">
+        <div class="painelTopo">
+            <h2>Meus favoritos</h2>
+            <button type="button" class="fecharPainel" aria-label="Fechar favoritos"><svg class="icon">
+                    <use href="#i-close" />
+                </svg></button>
+        </div>
+        <ul class="painelLista" id="listaFavoritos"></ul>
+        <p class="painelVazio" id="vazioFavoritos">Você ainda não favoritou nenhum produto. Clique no coração de um
+            produto para salvá-lo aqui.</p>
+    </aside>
+
+    <!-- Sacola -->
+    <aside class="painel" id="painelCarrinho" aria-label="Sacola de compras" aria-hidden="true">
+        <div class="painelTopo">
+            <h2>Sua sacola</h2>
+            <button type="button" class="fecharPainel" aria-label="Fechar sacola"><svg class="icon">
+                    <use href="#i-close" />
+                </svg></button>
+        </div>
+        <ul class="painelLista" id="listaCarrinho"></ul>
+        <p class="painelVazio" id="vazioCarrinho">Sua sacola está vazia. Adicione um produto para começar.</p>
+        <div class="painelRodape" id="rodapeCarrinho">
+            <div class="painelTotal"><span>Total</span><strong id="totalCarrinho">R$ 0,00</strong></div>
+            <p class="painelParcela" id="parcelaCarrinho"></p>
+            <button type="button" class="btn btnDourado btnFinalizar" id="btnFinalizar">Finalizar compra</button>
+            <p class="painelAviso" id="avisoCarrinho" role="status" aria-live="polite"></p>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
