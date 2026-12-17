@@ -6,7 +6,7 @@ A Lumié Enxovais é um projeto de loja virtual fictícia, idealizado com o prop
 
 O projeto surgiu a partir de uma ideia própria, desde a criação do nome Lumié até o desenvolvimento da identidade visual e da estrutura do site.
 
-## ✨ Sobre o projeto
+## 📌 Sobre o projeto
 
 O site apresenta uma loja de enxovais fictícia, com diferentes categorias, coleções e elementos interativos.
 
@@ -21,7 +21,7 @@ Entre os recursos desenvolvidos estão:
 - Seção de avaliações fictícias.
 - Informações demonstrativas de contato.
 
-## 🛠️ Tecnologias utilizadas
+## 💻 Tecnologias utilizadas
 
 - HTML5
 - CSS3
