@@ -46,5 +46,3 @@ Projeto idealizado e desenvolvido por Jheniffer Vitória Evangelista, com apoio 
 Lumié Enxovais © 2026 Jheniffer Vitória Evangelista.
 
 Todos os direitos reservados.
-
-Este projeto é de autoria própria. Não é permitida a reprodução, cópia, distribuição, modificação ou utilização de seu código e elementos autorais sem autorização prévia da autora.
